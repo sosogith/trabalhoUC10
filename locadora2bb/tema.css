@@ -1,0 +1,269 @@
+/* Tema Xiao - Verde Água e Liyue */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: radial-gradient(circle at 20% 0%, rgba(43,211,167,0.15), transparent 40%),
+                radial-gradient(circle at 80% 20%, rgba(109,232,178,0.12), transparent 40%),
+                #0b1a14;
+    color: #e8fff5;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Brilhos leves animados */
+@keyframes sparkle {
+    0% {transform: translateY(0) scale(1); opacity: 0.5;}
+    50% {transform: translateY(-20px) scale(1.2); opacity: 1;}
+    100% {transform: translateY(0) scale(1); opacity: 0.5;}
+}
+
+.sparks {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: rgba(43,211,167,0.8);
+    border-radius: 50%;
+    animation: sparkle 3s infinite ease-in-out;
+}
+
+h1, h2 {
+    color: #2cd3a7;
+    text-shadow: 0 0 10px #2cd3a7, 0 0 20px #0fa37b;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #2cd3a7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e8fff5;
+    background-color: rgba(43,211,167,0.2);
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(43,211,167,0.6);
+    text-shadow: 0 0 5px #2cd3a7;
+}
+
+form input, form select, form button {
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+form button {
+    background-color: #2cd3a7;
+    color: #0b1a14;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #1fa383;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid rgba(43,211,167,0.3);
+}
+
+th {
+    background-color: rgba(43,211,167,0.2);
+}
+
+td {
+    background-color: rgba(43,211,167,0.1);
+}
+
+/* Pequeno efeito de brilho nos cards */
+.personagem:hover {
+    box-shadow: 0 0 15px #2cd3a7;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+
+
+
+
+/* :root {
+--verde-agua: #2bd3a7;
+--verde-escuro: #0b7a63;
+--verde-claro: #7ef2c0;
+--gold: #d4a017;
+--fundo: #0d1b14;
+}
+
+
+/* box-sizing : {} border-box */
+
+/*html, body {
+height: 100%;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+color: #e8fff5;
+background: radial-gradient(circle at 20% 0%, rgba(43,211,167,0.15), transparent 40%),
+radial-gradient(circle at 80% 20%, rgba(109,232,178,0.12), transparent 40%),
+#0a1f16;
+overflow-x: hidden;
+position: relative;
+}
+
+/* Fundo com faiscas verdes suaves 
+body::before {
+content: "";
+position: fixed;
+top: -10%;
+left: -10%;
+width: 120%;
+height: 120%;
+background: radial-gradient(circle at 20% 20%, rgba(43,211,167,0.35), transparent 25%),
+radial-gradient(circle at 70% 60%, rgba(0,255,127,0.25), transparent 25%);
+background-blend-mode: screen;
+filter: blur(0.5px);
+z-index: -1;
+animation: faiscas 6s linear infinite;
+pointer-events: none;
+}
+
+/* Pequenas faíscas que se movem 
+@keyframes faiscas {
+0% { transform: translate(0,0) rotate(0deg); opacity: 0.6; }
+50% { transform: translate(-6%, 4%) rotate(15deg); opacity: 0.9; }
+100% { transform: translate(0,0) rotate(0deg); opacity: 0.6; }
+}
+
+/* Parágrafo com efeito de borda suave 
+.container {
+max-width: 900px;
+margin: 0 auto;
+padding: 40px 20px;
+position: relative;
+}
+
+.header {
+display: flex;
+align-items: center;
+gap: 12px;
+margin-bottom: 20px;
+}
+
+.logo {
+width: 48px;
+height: 48px;
+border-radius: 50%;
+background: conic-gradient(from 180deg at 50% 50%, #2bd3a7, #0b7a63, #2bd3a7);
+box-shadow: 0 0 20px rgba(43,211,167,0.65);
+}
+.titulo {
+font-size: 28px;
+font-weight: 700;
+color: #eafff6;
+letter-spacing: 0.5px;
+text-shadow: 0 1px 0 rgba(0,0,0,0.2);
+margin: 0;
+}
+.subtitulo {
+color: #bdebd0;
+font-size: 14px;
+margin-top: 2px;
+}
+
+.card {
+background: rgba(8, 32, 24, 0.75);
+border: 1px solid rgba(0,0,0,0.25);
+border-radius: 12px;
+padding: 20px;
+box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+backdrop-filter: blur(2px);
+color: #eafff6;
+}
+
+h2, h3 {
+color: #eafff6;
+}
+
+a {
+color: #a7f0d2;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+color: #eafff6;
+}
+
+.input, input[type="text"], input[type="number"], input[type="date"] {
+width: 100%;
+padding: 10px;
+border-radius: 6px;
+border: 1px solid rgba(255,255,255,0.25);
+background: rgba(255,255,255,0.08);
+color: #eafff6;
+}
+label { display: block; margin: 8px 0 4px; }
+
+.btn {
+background: linear-gradient(135deg, #2bd3a7 0%, #0b7a63 100%);
+color: white;
+padding: 10px 16px;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+font-weight: 600;
+box-shadow: 0 6px 14px rgba(43,211,167,0.5);
+}
+.btn:hover {
+filter: brightness(1.05);
+transform: translateY(-1px);
+}
+
+.alert {
+padding: 10px;
+border-radius: 6px;
+margin-top: 8px;
+background: rgba(0, 0, 0, 0.2);
+border-left: 4px solid #2bd3a7;
+}
+
+footer {
+margin-top: 40px;
+color: #b8f3d9;
+font-size: 12px;
+text-align: center;
+opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+.titulo { font-size: 22px; }
+.container { padding: 20px; }
+} */
